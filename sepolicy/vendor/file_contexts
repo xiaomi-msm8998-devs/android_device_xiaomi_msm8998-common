@@ -4,6 +4,11 @@
 # DRM
 /(vendor|system/vendor)/bin/hw/android\.hardware\.drm@1\.1-service\.widevine u:object_r:hal_drm_widevine_exec:s0
 
+# Face unlock
+/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.face-service\.xiaomi u:object_r:hal_face_default_exec:s0
+/(vendor|system/vendor)/etc/faceunlock/resources\.zip         u:object_r:vendor_face_resources_file:s0
+/data/vendor/face(/.*)?                                       u:object_r:vendor_face_data_file:s0
+
 # Fingerprint
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint-service\.xiaomi u:object_r:hal_fingerprint_default_exec:s0
 /dev/goodix_fp                                                u:object_r:fingerprint_device:s0
